@@ -1,7 +1,7 @@
-## ROS Training Project
------
+ROS Training Project
+=====
 This project allows the user to rotate a motor in order to move forward or backwards. It is spam proof by forcing a delay between inputs (inputs given during movement are ignored).
------
+
 # How to compile:
 Clone entire directory, then cd to it and type **. build.sh**.
 

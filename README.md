@@ -7,9 +7,9 @@ Clone entire directory, then cd to it and type: <pre>**. build.sh**</pre>
 
 # How to run:
 Open 3 different terminals. Run the following commands on each one:
-<pre>1: **ros2 run controller controller**</pre>
-<pre>2: **ros2 run input_handler input_handler**</pre>
-<pre>3: **ros2 run motor_handler motor_handler**</pre>
+<pre>**ros2 run controller controller**</pre>
+<pre>**ros2 run input_handler input_handler**</pre>
+<pre>**ros2 run motor_handler motor_handler**</pre>
 
 You shall give your input on the terminal where you ran **controller**.
 Type 1 to move forward and 2 to move backwards.

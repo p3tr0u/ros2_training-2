@@ -6,7 +6,7 @@ This project allows the user to rotate a motor in order to move forward or backw
 Clone entire directory, then cd to it and type: <pre><b>. build.sh</b></pre> 
 
 # How to run:
-Open 3 different terminals. Run the following commands on each one:
+Open 3 different terminals. Run these commands (one per terminal):
 <pre><b>ros2 run controller controller</b></pre>
 <pre><b>ros2 run input_handler input_handler</b></pre>
 <pre><b>ros2 run motor_handler motor_handler</b></pre>

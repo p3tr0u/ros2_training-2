@@ -1,0 +1,47 @@
+[0.013s] Invoking command in '/home/prog1/ros2_training/build/motor_handler': AMENT_PREFIX_PATH=/home/prog1/ros2_training/install/motor_action:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/prog1/ros2_training/install/motor_action:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/prog1/ros2_training/install/motor_action/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/prog1/ros2_training/build/motor_handler -- -j2 -l2
+[0.058s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.239s] -- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.262s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.269s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.280s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.291s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.358s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.362s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.438s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.522s] -- Found rclcpp_action: 28.1.18 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[0.559s] -- Found motor_action: 0.0.0 (/home/prog1/ros2_training/install/motor_action/share/motor_action/cmake)
+[0.583s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.675s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.675s] -- Configured cppcheck include dirs: 
+[0.675s] -- Configured cppcheck exclude dirs and/or files: 
+[0.676s] -- Added test 'lint_cmake' to check CMake code style
+[0.677s] -- Added test 'uncrustify' to check C / C++ code style
+[0.677s] -- Configured uncrustify additional arguments: 
+[0.678s] -- Added test 'xmllint' to check XML markup files
+[0.679s] -- Configuring done (0.6s)
+[0.698s] -- Generating done (0.0s)
+[0.701s] -- Build files have been written to: /home/prog1/ros2_training/build/motor_handler
+[0.758s] [ 50%] [32mBuilding CXX object CMakeFiles/motor_handler.dir/src/motor_handler.cpp.o[0m
+[3.796s] [100%] [32m[1mLinking CXX executable motor_handler[0m
+[3.981s] [100%] Built target motor_handler
+[3.991s] Invoked command in '/home/prog1/ros2_training/build/motor_handler' returned '0': AMENT_PREFIX_PATH=/home/prog1/ros2_training/install/motor_action:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/prog1/ros2_training/install/motor_action:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/prog1/ros2_training/install/motor_action/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/prog1/ros2_training/build/motor_handler -- -j2 -l2
+[3.993s] Invoking command in '/home/prog1/ros2_training/build/motor_handler': AMENT_PREFIX_PATH=/home/prog1/ros2_training/install/motor_action:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/prog1/ros2_training/install/motor_action:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/prog1/ros2_training/install/motor_action/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/prog1/ros2_training/build/motor_handler
+[4.001s] -- Install configuration: ""
+[4.003s] -- Installing: /home/prog1/ros2_training/install/motor_handler/lib/motor_handler/motor_handler
+[4.004s] -- Set non-toolchain portion of runtime path of "/home/prog1/ros2_training/install/motor_handler/lib/motor_handler/motor_handler" to ""
+[4.004s] -- Up-to-date: /home/prog1/ros2_training/install/motor_handler/share/ament_index/resource_index/package_run_dependencies/motor_handler
+[4.004s] -- Installing: /home/prog1/ros2_training/install/motor_handler/share/ament_index/resource_index/parent_prefix_path/motor_handler
+[4.005s] -- Installing: /home/prog1/ros2_training/install/motor_handler/share/motor_handler/environment/ament_prefix_path.sh
+[4.006s] -- Up-to-date: /home/prog1/ros2_training/install/motor_handler/share/motor_handler/environment/ament_prefix_path.dsv
+[4.006s] -- Installing: /home/prog1/ros2_training/install/motor_handler/share/motor_handler/environment/path.sh
+[4.008s] -- Up-to-date: /home/prog1/ros2_training/install/motor_handler/share/motor_handler/environment/path.dsv
+[4.008s] -- Up-to-date: /home/prog1/ros2_training/install/motor_handler/share/motor_handler/local_setup.bash
+[4.008s] -- Up-to-date: /home/prog1/ros2_training/install/motor_handler/share/motor_handler/local_setup.sh
+[4.008s] -- Up-to-date: /home/prog1/ros2_training/install/motor_handler/share/motor_handler/local_setup.zsh
+[4.008s] -- Up-to-date: /home/prog1/ros2_training/install/motor_handler/share/motor_handler/local_setup.dsv
+[4.008s] -- Up-to-date: /home/prog1/ros2_training/install/motor_handler/share/motor_handler/package.dsv
+[4.008s] -- Up-to-date: /home/prog1/ros2_training/install/motor_handler/share/ament_index/resource_index/packages/motor_handler
+[4.008s] -- Up-to-date: /home/prog1/ros2_training/install/motor_handler/share/motor_handler/cmake/motor_handlerConfig.cmake
+[4.008s] -- Up-to-date: /home/prog1/ros2_training/install/motor_handler/share/motor_handler/cmake/motor_handlerConfig-version.cmake
+[4.009s] -- Up-to-date: /home/prog1/ros2_training/install/motor_handler/share/motor_handler/package.xml
+[4.010s] Invoked command in '/home/prog1/ros2_training/build/motor_handler' returned '0': AMENT_PREFIX_PATH=/home/prog1/ros2_training/install/motor_action:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/prog1/ros2_training/install/motor_action:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/prog1/ros2_training/install/motor_action/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/prog1/ros2_training/build/motor_handler

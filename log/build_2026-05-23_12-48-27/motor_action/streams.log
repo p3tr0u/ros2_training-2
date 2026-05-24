@@ -1,0 +1,235 @@
+[0.019s] Invoking command in '/home/prog1/ros2_training/build/motor_action': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/prog1/ros2_training/build/motor_action -- -j2 -l2
+[0.132s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.257s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.265s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.319s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.364s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.707s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[0.809s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.930s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.933s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[1.247s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[1.293s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.310s] -- Configuring done (1.2s)
+[1.387s] -- Generating done (0.1s)
+[1.402s] -- Build files have been written to: /home/prog1/ros2_training/build/motor_action
+[1.437s] [  2%] Built target motor_action__rosidl_generator_type_description
+[1.475s] [  5%] Built target motor_action__rs
+[1.508s] [  5%] Built target ament_cmake_python_copy_motor_action
+[1.535s] [  8%] Built target motor_action__cpp
+[1.568s] [ 11%] [32mBuilding C object CMakeFiles/motor_action__rosidl_generator_c.dir/rosidl_generator_c/motor_action/action/detail/move__description.c.o[0m
+[1.687s] [ 14%] [32mBuilding C object CMakeFiles/motor_action__rosidl_generator_c.dir/rosidl_generator_c/motor_action/action/detail/move__functions.c.o[0m
+[1.807s] [ 17%] [32mBuilding C object CMakeFiles/motor_action__rosidl_generator_c.dir/rosidl_generator_c/motor_action/action/detail/move__type_support.c.o[0m
+[1.845s] [ 20%] [32m[1mLinking C shared library libmotor_action__rosidl_generator_c.so[0m
+[1.890s] [ 22%] Built target motor_action__rosidl_generator_c
+[2.052s] running egg_info
+[2.066s] writing motor_action.egg-info/PKG-INFO
+[2.067s] writing dependency_links to motor_action.egg-info/dependency_links.txt
+[2.067s] writing top-level names to motor_action.egg-info/top_level.txt
+[2.107s] reading manifest file 'motor_action.egg-info/SOURCES.txt'
+[2.109s] writing manifest file 'motor_action.egg-info/SOURCES.txt'
+[2.132s] [ 22%] Built target ament_cmake_python_build_motor_action_egg
+[2.160s] [ 25%] [32mBuilding CXX object CMakeFiles/motor_action__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/motor_action/action/move__type_support.cpp.o[0m
+[2.723s] [ 28%] [32m[1mLinking CXX shared library libmotor_action__rosidl_typesupport_cpp.so[0m
+[2.795s] [ 31%] Built target motor_action__rosidl_typesupport_cpp
+[2.823s] [ 34%] [32mBuilding CXX object CMakeFiles/motor_action__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/motor_action/action/detail/move__type_support_c.cpp.o[0m
+[3.248s] [ 37%] [32m[1mLinking CXX shared library libmotor_action__rosidl_typesupport_fastrtps_c.so[0m
+[3.296s] [ 40%] Built target motor_action__rosidl_typesupport_fastrtps_c
+[3.317s] [ 42%] [32mBuilding C object CMakeFiles/motor_action__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/motor_action/action/detail/move__type_support.c.o[0m
+[3.375s] [ 45%] [32m[1mLinking C shared library libmotor_action__rosidl_typesupport_introspection_c.so[0m
+[3.402s] [ 48%] Built target motor_action__rosidl_typesupport_introspection_c
+[3.422s] [ 51%] [32mBuilding CXX object CMakeFiles/motor_action__rosidl_typesupport_c.dir/rosidl_typesupport_c/motor_action/action/move__type_support.cpp.o[0m
+[3.476s] [ 54%] [32m[1mLinking CXX shared library libmotor_action__rosidl_typesupport_c.so[0m
+[3.512s] [ 57%] Built target motor_action__rosidl_typesupport_c
+[3.534s] [ 60%] [32mBuilding CXX object CMakeFiles/motor_action__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/motor_action/action/detail/dds_fastrtps/move__type_support.cpp.o[0m
+[4.241s] [ 62%] [32m[1mLinking CXX shared library libmotor_action__rosidl_typesupport_fastrtps_cpp.so[0m
+[4.308s] [ 65%] Built target motor_action__rosidl_typesupport_fastrtps_cpp
+[4.333s] [ 68%] [32mBuilding CXX object CMakeFiles/motor_action__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/motor_action/action/detail/move__type_support.cpp.o[0m
+[4.889s] [ 71%] [32m[1mLinking CXX shared library libmotor_action__rosidl_typesupport_introspection_cpp.so[0m
+[4.958s] [ 74%] Built target motor_action__rosidl_typesupport_introspection_cpp
+[4.978s] [ 74%] Built target motor_action
+[4.997s] [ 77%] Built target motor_action__py
+[5.019s] [ 80%] [32mBuilding C object CMakeFiles/motor_action__rosidl_generator_py.dir/rosidl_generator_py/motor_action/action/_move_s.c.o[0m
+[5.216s] [ 82%] [32m[1mLinking C shared library libmotor_action__rosidl_generator_py.so[0m
+[5.261s] [ 82%] Built target motor_action__rosidl_generator_py
+[5.282s] [ 85%] [32mBuilding C object CMakeFiles/motor_action_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/motor_action/_motor_action_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[5.385s] [ 88%] [32m[1mLinking C shared module rosidl_generator_py/motor_action/motor_action_s__rosidl_typesupport_fastrtps_c.so[0m
+[5.414s] [ 88%] Built target motor_action_s__rosidl_typesupport_fastrtps_c
+[5.438s] [ 91%] [32mBuilding C object CMakeFiles/motor_action_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/motor_action/_motor_action_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[5.539s] [ 94%] [32m[1mLinking C shared module rosidl_generator_py/motor_action/motor_action_s__rosidl_typesupport_introspection_c.so[0m
+[5.569s] [ 94%] Built target motor_action_s__rosidl_typesupport_introspection_c
+[5.593s] [ 97%] [32mBuilding C object CMakeFiles/motor_action_s__rosidl_typesupport_c.dir/rosidl_generator_py/motor_action/_motor_action_s.ep.rosidl_typesupport_c.c.o[0m
+[5.695s] [100%] [32m[1mLinking C shared module rosidl_generator_py/motor_action/motor_action_s__rosidl_typesupport_c.so[0m
+[5.722s] [100%] Built target motor_action_s__rosidl_typesupport_c
+[5.731s] Invoked command in '/home/prog1/ros2_training/build/motor_action' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/prog1/ros2_training/build/motor_action -- -j2 -l2
+[5.741s] Invoking command in '/home/prog1/ros2_training/build/motor_action': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/prog1/ros2_training/build/motor_action
+[5.748s] -- Install configuration: ""
+[5.750s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/ament_index/resource_index/rosidl_interfaces/motor_action
+[5.750s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/action/Move.json
+[5.751s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action
+[5.751s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/msg
+[5.751s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/msg/rosidl_generator_c__visibility_control.h
+[5.752s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action
+[5.752s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/rotate.h
+[5.752s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/move.h
+[5.752s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail
+[5.753s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/move__functions.c
+[5.753s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/move__type_support.c
+[5.753s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/rotate__type_support.h
+[5.753s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/rotate__struct.h
+[5.753s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/move__type_support.h
+[5.753s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/move__struct.h
+[5.753s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/rotate__description.c
+[5.753s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/rotate__functions.h
+[5.753s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/rotate__functions.c
+[5.753s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/rotate__type_support.c
+[5.753s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/move__functions.h
+[5.753s] -- Installing: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/move__description.c
+[5.753s] -- Installing: /home/prog1/ros2_training/install/motor_action/share/motor_action/environment/library_path.sh
+[5.753s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/environment/library_path.dsv
+[5.754s] -- Installing: /home/prog1/ros2_training/install/motor_action/lib/libmotor_action__rosidl_generator_c.so
+[5.755s] -- Set non-toolchain portion of runtime path of "/home/prog1/ros2_training/install/motor_action/lib/libmotor_action__rosidl_generator_c.so" to ""
+[5.755s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action
+[5.755s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/msg
+[5.755s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[5.755s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action
+[5.756s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail
+[5.756s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/rotate__rosidl_typesupport_fastrtps_c.h
+[5.756s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/move__rosidl_typesupport_fastrtps_c.h
+[5.757s] -- Installing: /home/prog1/ros2_training/install/motor_action/lib/libmotor_action__rosidl_typesupport_fastrtps_c.so
+[5.757s] -- Set non-toolchain portion of runtime path of "/home/prog1/ros2_training/install/motor_action/lib/libmotor_action__rosidl_typesupport_fastrtps_c.so" to ""
+[5.757s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action
+[5.757s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/msg
+[5.757s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[5.757s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action
+[5.757s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail
+[5.758s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/move__rosidl_typesupport_introspection_c.h
+[5.758s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/move__type_support.c
+[5.758s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/rotate__rosidl_typesupport_introspection_c.h
+[5.758s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/rotate__type_support.c
+[5.759s] -- Installing: /home/prog1/ros2_training/install/motor_action/lib/libmotor_action__rosidl_typesupport_introspection_c.so
+[5.760s] -- Set non-toolchain portion of runtime path of "/home/prog1/ros2_training/install/motor_action/lib/libmotor_action__rosidl_typesupport_introspection_c.so" to ""
+[5.760s] -- Installing: /home/prog1/ros2_training/install/motor_action/lib/libmotor_action__rosidl_typesupport_c.so
+[5.761s] -- Set non-toolchain portion of runtime path of "/home/prog1/ros2_training/install/motor_action/lib/libmotor_action__rosidl_typesupport_c.so" to ""
+[5.761s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action
+[5.761s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/msg
+[5.761s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/msg/rosidl_generator_cpp__visibility_control.hpp
+[5.761s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action
+[5.761s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/rotate.hpp
+[5.762s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/move.hpp
+[5.762s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail
+[5.762s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/move__traits.hpp
+[5.762s] -- Installing: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/move__builder.hpp
+[5.762s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/move__type_support.hpp
+[5.762s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/rotate__builder.hpp
+[5.762s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/rotate__struct.hpp
+[5.762s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/move__struct.hpp
+[5.762s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/rotate__type_support.hpp
+[5.762s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/rotate__traits.hpp
+[5.762s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action
+[5.763s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/msg
+[5.763s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[5.763s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action
+[5.763s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail
+[5.763s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/rotate__rosidl_typesupport_fastrtps_cpp.hpp
+[5.763s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/move__rosidl_typesupport_fastrtps_cpp.hpp
+[5.763s] -- Installing: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/dds_fastrtps
+[5.764s] -- Installing: /home/prog1/ros2_training/install/motor_action/lib/libmotor_action__rosidl_typesupport_fastrtps_cpp.so
+[5.764s] -- Set non-toolchain portion of runtime path of "/home/prog1/ros2_training/install/motor_action/lib/libmotor_action__rosidl_typesupport_fastrtps_cpp.so" to ""
+[5.764s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action
+[5.765s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action
+[5.765s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail
+[5.765s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/move__rosidl_typesupport_introspection_cpp.hpp
+[5.765s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/rotate__type_support.cpp
+[5.765s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/move__type_support.cpp
+[5.765s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/include/motor_action/motor_action/action/detail/rotate__rosidl_typesupport_introspection_cpp.hpp
+[5.766s] -- Installing: /home/prog1/ros2_training/install/motor_action/lib/libmotor_action__rosidl_typesupport_introspection_cpp.so
+[5.766s] -- Set non-toolchain portion of runtime path of "/home/prog1/ros2_training/install/motor_action/lib/libmotor_action__rosidl_typesupport_introspection_cpp.so" to ""
+[5.768s] -- Installing: /home/prog1/ros2_training/install/motor_action/lib/libmotor_action__rosidl_typesupport_cpp.so
+[5.768s] -- Set non-toolchain portion of runtime path of "/home/prog1/ros2_training/install/motor_action/lib/libmotor_action__rosidl_typesupport_cpp.so" to ""
+[5.768s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/environment/pythonpath.sh
+[5.768s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/environment/pythonpath.dsv
+[5.769s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action-0.0.0-py3.12.egg-info
+[5.769s] -- Installing: /home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action-0.0.0-py3.12.egg-info/dependency_links.txt
+[5.769s] -- Installing: /home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action-0.0.0-py3.12.egg-info/PKG-INFO
+[5.769s] -- Installing: /home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action-0.0.0-py3.12.egg-info/SOURCES.txt
+[5.769s] -- Installing: /home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action-0.0.0-py3.12.egg-info/top_level.txt
+[5.770s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action
+[5.770s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/_motor_action_s.ep.rosidl_typesupport_introspection_c.c
+[5.770s] -- Installing: /home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/motor_action_s__rosidl_typesupport_c.so
+[5.771s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/_motor_action_s.ep.rosidl_typesupport_fastrtps_c.c
+[5.771s] -- Installing: /home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/__init__.py
+[5.771s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/_motor_action_s.ep.rosidl_typesupport_c.c
+[5.771s] -- Installing: /home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/motor_action_s__rosidl_typesupport_introspection_c.so
+[5.771s] -- Installing: /home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/motor_action_s__rosidl_typesupport_fastrtps_c.so
+[5.771s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/action
+[5.771s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/action/_move_s.c
+[5.771s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/action/_rotate_s.c
+[5.771s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/action/__init__.py
+[5.771s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/action/_move.py
+[5.771s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/action/_rotate.py
+[5.819s] Listing '/home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action'...
+[5.819s] Compiling '/home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/__init__.py'...
+[5.819s] Listing '/home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/action'...
+[5.819s] Compiling '/home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/action/__init__.py'...
+[5.820s] Compiling '/home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/action/_move.py'...
+[5.820s] Compiling '/home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/action/_rotate.py'...
+[5.823s] -- Installing: /home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/motor_action_s__rosidl_typesupport_fastrtps_c.so
+[5.824s] -- Set non-toolchain portion of runtime path of "/home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/motor_action_s__rosidl_typesupport_fastrtps_c.so" to ""
+[5.824s] -- Installing: /home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/motor_action_s__rosidl_typesupport_introspection_c.so
+[5.824s] -- Set non-toolchain portion of runtime path of "/home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/motor_action_s__rosidl_typesupport_introspection_c.so" to ""
+[5.825s] -- Installing: /home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/motor_action_s__rosidl_typesupport_c.so
+[5.825s] -- Set non-toolchain portion of runtime path of "/home/prog1/ros2_training/install/motor_action/lib/python3.12/site-packages/motor_action/motor_action_s__rosidl_typesupport_c.so" to ""
+[5.828s] -- Installing: /home/prog1/ros2_training/install/motor_action/lib/libmotor_action__rosidl_generator_py.so
+[5.828s] -- Set non-toolchain portion of runtime path of "/home/prog1/ros2_training/install/motor_action/lib/libmotor_action__rosidl_generator_py.so" to ""
+[5.829s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/ament_index/resource_index/rust_packages/motor_action
+[5.829s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/rust
+[5.830s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/rust/src
+[5.830s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/rust/src/lib.rs
+[5.830s] -- Installing: /home/prog1/ros2_training/install/motor_action/share/motor_action/rust/src/action.rs
+[5.830s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/rust/src/action
+[5.831s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/rust/src/action/rmw.rs
+[5.831s] -- Installing: /home/prog1/ros2_training/install/motor_action/share/motor_action/rust/Cargo.toml
+[5.831s] -- Installing: /home/prog1/ros2_training/install/motor_action/share/motor_action/rust/build.rs
+[5.832s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/action/Move.idl
+[5.832s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/action/Move.action
+[5.832s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/ament_index/resource_index/package_run_dependencies/motor_action
+[5.832s] -- Installing: /home/prog1/ros2_training/install/motor_action/share/ament_index/resource_index/parent_prefix_path/motor_action
+[5.833s] -- Installing: /home/prog1/ros2_training/install/motor_action/share/motor_action/environment/ament_prefix_path.sh
+[5.833s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/environment/ament_prefix_path.dsv
+[5.833s] -- Installing: /home/prog1/ros2_training/install/motor_action/share/motor_action/environment/path.sh
+[5.833s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/environment/path.dsv
+[5.833s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/local_setup.bash
+[5.833s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/local_setup.sh
+[5.834s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/local_setup.zsh
+[5.834s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/local_setup.dsv
+[5.834s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/package.dsv
+[5.834s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/ament_index/resource_index/packages/motor_action
+[5.835s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/export_motor_action__rosidl_generator_cExport.cmake
+[5.835s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/export_motor_action__rosidl_generator_cExport-noconfig.cmake
+[5.835s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/export_motor_action__rosidl_typesupport_fastrtps_cExport.cmake
+[5.836s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/export_motor_action__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[5.836s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/motor_action__rosidl_typesupport_introspection_cExport.cmake
+[5.836s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/motor_action__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[5.837s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/motor_action__rosidl_typesupport_cExport.cmake
+[5.837s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/motor_action__rosidl_typesupport_cExport-noconfig.cmake
+[5.837s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/export_motor_action__rosidl_generator_cppExport.cmake
+[5.838s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/export_motor_action__rosidl_typesupport_fastrtps_cppExport.cmake
+[5.838s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/export_motor_action__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[5.838s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/motor_action__rosidl_typesupport_introspection_cppExport.cmake
+[5.839s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/motor_action__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[5.839s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/motor_action__rosidl_typesupport_cppExport.cmake
+[5.839s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/motor_action__rosidl_typesupport_cppExport-noconfig.cmake
+[5.840s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/export_motor_action__rosidl_generator_pyExport.cmake
+[5.840s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/export_motor_action__rosidl_generator_pyExport-noconfig.cmake
+[5.840s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/rosidl_cmake-extras.cmake
+[5.840s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/ament_cmake_export_dependencies-extras.cmake
+[5.840s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/ament_cmake_export_include_directories-extras.cmake
+[5.840s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/ament_cmake_export_libraries-extras.cmake
+[5.840s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/ament_cmake_export_targets-extras.cmake
+[5.840s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[5.840s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[5.841s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/motor_actionConfig.cmake
+[5.841s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/cmake/motor_actionConfig-version.cmake
+[5.841s] -- Up-to-date: /home/prog1/ros2_training/install/motor_action/share/motor_action/package.xml
+[5.842s] Invoked command in '/home/prog1/ros2_training/build/motor_action' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/prog1/ros2_training/build/motor_action
